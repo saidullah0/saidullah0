@@ -7,6 +7,7 @@ I build practical AI projects in computer vision and deep learning, and I like t
 - 🔭 Currently building: **Table Watch**, a computer-vision system that monitors restaurant tables in real time
 - 🌱 Learning: deep learning, object detection & tracking, MLOps
 - 🤝 Open to: AI/ML internships, research collaborations and open-source projects
+- 🌐 Portfolio: [saidullah0.github.io](https://saidullah0.github.io)
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/said-ullah-692564352)
 
 ---
@@ -45,10 +46,6 @@ Four machine-learning projects completed during my summer internship.
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=saidullah0&show_icons=true&hide_border=true&count_private=true" alt="Said's GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saidullah0&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-
-<p>
-  <img height="165" src="https://streak-stats.demolab.com?user=saidullah0&hide_border=true" alt="Said's GitHub contribution streak" />
 </p>
 
 ---
