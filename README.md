@@ -47,6 +47,10 @@ Four machine-learning projects completed during my summer internship.
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saidullah0&layout=compact&hide_border=true" alt="Top languages" />
 </p>
 
+<p>
+  <img height="165" src="https://streak-stats.demolab.com?user=saidullah0&hide_border=true" alt="Said's GitHub contribution streak" />
+</p>
+
 ---
 
 ⭐ *Learning today. Building tomorrow.*
